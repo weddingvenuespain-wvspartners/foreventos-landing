@@ -3,7 +3,7 @@
     <div class="pie-top">
       <div class="pie-marca">
         <a href="/" class="pie-logo" aria-label="FOREVENTOS, inicio">{{logo}}</a>
-        <p>Tecnología y marketing para espacios de bodas, wedding planners y caterings.</p>
+        <p>Tecnología y marketing para espacios de bodas, wedding planners, caterings y otros proveedores de eventos.</p>
       </div>
       <div class="pie-cols">
         <div><h4>Páginas</h4><ul>
@@ -21,3 +21,22 @@
   </div>
   <div class="pie-grande" aria-hidden="true">{{logo}}</div>
 </footer>
+
+<!-- Aviso del boceto web gratis: aparece a los 12 s (base.js), no en contacto, y si se cierra no vuelve en 7 días -->
+<div class="boceto-pop" data-boceto hidden>
+  <div class="bp-fondo" data-boceto-cerrar></div>
+  <div class="bp-caja" role="dialog" aria-modal="true" aria-labelledby="bpTit">
+    <button class="bp-x" type="button" data-boceto-cerrar aria-label="Cerrar">{{i:cerrar}}</button>
+    <div class="bp-vis" aria-hidden="true">
+      <div class="bp-nav"><div class="bp-bar"><i></i><i></i><i></i><span>tunegocio.com</span></div><img src="/boceto/escritorio.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+      <div class="bp-tel"><img src="/boceto/movil.jpg" alt="" width="600" height="1298" loading="lazy" decoding="async"></div>
+      <span class="bp-sello">Boceto</span>
+    </div>
+    <div class="bp-txt">
+      <b id="bpTit">Tu web nueva, gratis y sin compromiso</b>
+      <p>Te preparamos un boceto con tu marca y tus fotos. Si te gusta, seguimos.</p>
+      <a class="bp-si" href="/contacto">Quiero mi boceto {{i:flecha}}</a>
+      <button class="bp-no" type="button" data-boceto-cerrar>Ahora no, gracias</button>
+    </div>
+  </div>
+</div>

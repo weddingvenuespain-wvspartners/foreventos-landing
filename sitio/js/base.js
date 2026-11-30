@@ -227,3 +227,31 @@
     var L = window.FE_LEGAL || {}, el = document.getElementById('feLegal');
     if (el) el.textContent = [L.company, 'NIF ' + L.cif, L.address].filter(Boolean).join(' · ');
   })();
+
+  /* Aviso del boceto web gratis: a los 12 s en la página, salvo en contacto.
+     Si se cierra (o se pulsa el botón) no vuelve a salir en 7 días */
+  (function(){
+    var pop = document.querySelector('[data-boceto]'); if (!pop) return;
+    if (/\/(contacto|contact)\/?$/.test(location.pathname)) return;
+    var K = 'fe_boceto', DIAS = 7;
+    try { var v = +localStorage.getItem(K); if (v && Date.now() - v < DIAS * 864e5) return; } catch (e) {}
+    var antes = null;
+    function marcar(){ try { localStorage.setItem(K, String(Date.now())); } catch (e) {} }
+    function cerrar(){
+      marcar(); pop.classList.remove('on');
+      document.removeEventListener('keydown', tecla);
+      setTimeout(function(){ pop.hidden = true; if (antes && antes.focus) antes.focus(); }, 450);
+    }
+    function tecla(e){ if (e.key === 'Escape') cerrar(); }
+    function abrir(){
+      if (document.querySelector('#menuMovil.abierto')) return setTimeout(abrir, 4000);
+      antes = document.activeElement;
+      pop.hidden = false;
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ pop.classList.add('on'); }); });
+      document.addEventListener('keydown', tecla);
+      var si = pop.querySelector('.bp-si'); if (si) setTimeout(function(){ si.focus({ preventScroll:true }); }, 300);
+    }
+    [].forEach.call(pop.querySelectorAll('[data-boceto-cerrar]'), function(b){ b.addEventListener('click', cerrar); });
+    pop.querySelector('.bp-si').addEventListener('click', marcar);
+    setTimeout(abrir, 12000);
+  })();

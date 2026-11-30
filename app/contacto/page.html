@@ -419,6 +419,60 @@ body.mm-on .nav-r .btn{ --bg:#fff; --fg:var(--ink); }
   *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
   .js .rv, .js .rv-clip > *, .js .split .w > span{ opacity:1; transform:none; clip-path:none; }
 }
+
+/* ===== Aviso del boceto web gratis (aparece a los 12 s) =====
+   Izquierda: panel verde de la marca con el boceto (web en navegador + móvil) y un sello.
+   Derecha: la promesa, tres pasos y un solo botón */
+.boceto-pop{ position:fixed; inset:0; z-index:90; display:grid; place-items:center; padding:20px; }
+.boceto-pop[hidden]{ display:none; }
+.bp-fondo{ position:absolute; inset:0; background:rgba(20,26,23,.45); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); opacity:0; transition:opacity .5s var(--ease); }
+.bp-caja{ position:relative; display:grid; grid-template-columns:1fr 1fr; width:min(780px, 100%); min-height:420px; overflow:hidden; border-radius:28px; color:var(--ink); background:var(--paper); box-shadow:0 0 0 1px rgba(20,26,23,.06), 0 50px 100px -40px rgba(20,26,23,.7); opacity:0; transform:translateY(22px) scale(.97); transition:opacity .5s var(--ease), transform .7s var(--ease); }
+.boceto-pop.on .bp-fondo{ opacity:1; }
+.boceto-pop.on .bp-caja{ opacity:1; transform:none; }
+.bp-x{ position:absolute; top:14px; right:14px; z-index:3; width:36px; height:36px; display:grid; place-items:center; border:0; border-radius:50%; background:var(--sand); color:var(--ink); cursor:pointer; transition:background .25s, transform .3s var(--ease); }
+.bp-x:hover{ background:#DED9CC; transform:rotate(90deg); }
+.bp-x .ic{ font-size:17px; }
+
+/* Panel visual */
+.bp-vis{ position:relative; overflow:hidden; background:var(--forest); }
+.bp-vis::before{ content:""; position:absolute; inset:0; background:radial-gradient(80% 60% at 20% 100%, rgba(130,196,163,.28), transparent 70%), radial-gradient(60% 50% at 100% 0%, rgba(65,159,112,.22), transparent 70%); }
+.bp-nav{ position:absolute; left:28px; top:56px; width:118%; border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 30px 50px -24px rgba(0,0,0,.7); transform:rotate(-4deg); transform-origin:left top; transition:transform 1s var(--ease); }
+.bp-bar{ display:flex; align-items:center; gap:5px; height:24px; padding:0 10px; background:#F1EFE9; }
+.bp-bar i{ width:7px; height:7px; border-radius:50%; background:#D6D2C7; }
+.bp-bar span{ margin-left:8px; font-size:10.5px; color:#8A8F8B; }
+.bp-nav img{ display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; }
+.bp-tel{ position:absolute; right:26px; bottom:-26px; width:30%; aspect-ratio:9/19; border-radius:22px; overflow:hidden; background:#111; border:5px solid #111; box-shadow:0 30px 50px -20px rgba(0,0,0,.75); transform:rotate(6deg); transition:transform 1s var(--ease); }
+.bp-tel img{ display:block; width:100%; height:100%; object-fit:cover; object-position:top; border-radius:16px; }
+.bp-sello{ position:absolute; left:24px; bottom:24px; z-index:2; display:inline-flex; align-items:center; gap:7px; padding:7px 13px 7px 11px; border-radius:999px; font-size:13px; font-weight:600; color:var(--ink); background:var(--paper); box-shadow:0 10px 24px -12px rgba(0,0,0,.6); }
+.bp-sello::before{ content:""; width:8px; height:8px; border-radius:50%; background:var(--green); box-shadow:0 0 0 3px rgba(65,159,112,.22); }
+.boceto-pop.on .bp-nav{ transform:rotate(-2.5deg); }
+.boceto-pop.on .bp-tel{ transform:rotate(4deg) translateY(-8px); }
+
+/* Texto */
+.bp-txt{ display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:44px 40px 36px; }
+.bp-txt small{ font-size:13px; font-weight:600; color:#22734A; }
+.bp-txt b{ margin-top:0; font-family:var(--display); font-size:34px; font-weight:700; letter-spacing:-.035em; line-height:1.05; text-wrap:balance; }
+.bp-txt p{ margin:14px 0 0; font-size:16px; line-height:1.5; color:var(--muted); }
+.bp-si{ display:inline-flex; align-items:center; justify-content:center; gap:10px; width:100%; height:52px; margin-top:26px; padding:0 22px; border-radius:999px; font-size:15.5px; font-weight:700; color:#fff; background:var(--green); text-decoration:none; box-shadow:0 12px 26px -14px rgba(65,159,112,.8); transition:background .3s, gap .4s var(--ease), transform .3s; }
+@media (hover:hover){ .bp-si:hover{ background:#4DB07F; gap:14px; } }
+.bp-si:active{ transform:scale(.98); }
+.bp-no{ align-self:center; margin-top:12px; border:0; padding:4px 8px; background:none; font:inherit; font-size:13.5px; font-weight:500; color:var(--muted); cursor:pointer; }
+.bp-no:hover{ color:var(--ink); }
+
+@media (max-width:720px){
+  .boceto-pop{ place-items:end center; padding:10px; }
+  .bp-caja{ grid-template-columns:1fr; min-height:0; max-height:calc(100svh - 20px); overflow:auto; border-radius:26px; transform:translateY(60px); }
+  .bp-vis{ height:190px; }
+  .bp-nav{ left:22px; top:36px; width:84%; }
+  .bp-tel{ right:22px; bottom:-60px; width:26%; }
+  .bp-sello{ left:18px; bottom:16px; }
+  .bp-x{ background:var(--paper); }
+  .bp-txt{ padding:22px 22px 18px; }
+  .bp-txt b{ font-size:25px; }
+  .bp-txt p{ font-size:14.5px; margin-top:8px; }
+  .bp-si{ margin-top:18px; }
+}
+@media (prefers-reduced-motion: reduce){ .bp-fondo, .bp-caja, .bp-nav, .bp-tel{ transition:none; } }
 /* ================= Piezas comunes de las páginas interiores ================= */
 .ph-row .lead{ max-width:44ch; }
 .ph-btns{ display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:28px; }
@@ -865,7 +919,7 @@ small.ph-l{ width:75%; height:7px; }
     <div class="pie-top">
       <div class="pie-marca">
         <a href="/" class="pie-logo" aria-label="FOREVENTOS, inicio"><svg class="logo" role="img" aria-label="FOREVENTOS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 966.65 126.42"><g transform="translate(-18.68 -13.64) scale(1.2598099999999999)"><path d="M18.02 60.75A42 42 0 0 1 21.64 44.91L38.99 52.64A23 23 0 0 0 37.01 61.32Z" fill="#1C221F"/><path d="M22.72 42.66A42 42 0 0 1 32.85 29.95L45.13 44.45A23 23 0 0 0 39.58 51.41Z" fill="#1C221F"/><path d="M34.8 28.4A42 42 0 0 1 49.44 21.35L54.22 39.74A23 23 0 0 0 46.2 43.6Z" fill="#1C221F"/><path d="M50.71 14.91A48 48 0 0 1 69.29 14.91L64.26 40.42A22 22 0 0 0 55.74 40.42Z" fill="#419F70"/><path d="M70.56 21.35A42 42 0 0 1 85.2 28.4L73.8 43.6A23 23 0 0 0 65.78 39.74Z" fill="#1C221F"/><path d="M87.15 29.95A42 42 0 0 1 97.28 42.66L80.42 51.41A23 23 0 0 0 74.87 44.45Z" fill="#1C221F"/><path d="M98.36 44.91A42 42 0 0 1 101.98 60.75L82.99 61.32A23 23 0 0 0 81.01 52.64Z" fill="#1C221F"/><rect x="18" y="63.93" width="19" height="44.07" rx="1.2" fill="#1C221F"/><rect x="83" y="63.93" width="19" height="44.07" rx="1.2" fill="#1C221F"/></g><path transform="translate(155.15 99.76)" fill="#1C221F" d="M48.10-41.40L48.10-29.90L20.90-29.90L20.90 0L8.10 0L8.10-73.10L53.30-73.10L53.30-61.30L20.90-61.30L20.90-41.40L48.10-41.40ZM137.60-63.85Q147.50-53.30 147.50-36.60Q147.50-19.90 137.55-9.35Q127.60 1.20 111.90 1.20Q96.20 1.20 86.40-9.35Q76.60-19.90 76.60-36.60Q76.60-53.30 86.45-63.85Q96.30-74.40 112-74.40Q127.70-74.40 137.60-63.85ZM134-36.60L134-36.60Q134-48.30 128.05-55.20Q122.10-62.10 112-62.10Q101.90-62.10 95.95-55.20Q90-48.30 90-36.60Q90-24.90 95.95-18Q101.90-11.10 112-11.10L112-11.10Q122-11.10 128-18.05Q134-25 134-36.60ZM188.20-27.30L188.20 0L175.40 0L175.40-73.10L203.30-73.10Q215.80-73.10 222.70-67.10Q229.60-61.10 229.60-50.30L229.60-50.30Q229.60-35.40 216.40-30L216.40-30L230.30 0L216.30 0L203.90-27.30L188.20-27.30ZM203.30-61.70L188.20-61.70L188.20-38.60L203.30-38.60Q209.40-38.60 212.80-41.70Q216.20-44.80 216.20-50.30L216.20-50.30Q216.20-55.70 212.80-58.70Q209.40-61.70 203.30-61.70L203.30-61.70ZM303.80-11.80L303.80 0L258.40 0L258.40-73.10L303.80-73.10L303.80-61.30L271.20-61.30L271.20-42.50L300.40-42.50L300.40-31.20L271.20-31.20L271.20-11.80L303.80-11.80ZM367.40 0L354.20 0L326.60-73.10L340.20-73.10L356.20-31Q358.70-24.10 360.80-16.40L360.80-16.40Q363.20-24.90 365.50-31L365.50-31L381.30-73.10L394.60-73.10L367.40 0ZM465.10-11.80L465.10 0L419.70 0L419.70-73.10L465.10-73.10L465.10-61.30L432.50-61.30L432.50-42.50L461.70-42.50L461.70-31.20L432.50-31.20L432.50-11.80L465.10-11.80ZM507.60-51.80L507.60 0L495.00 0L495.00-73.10L507.70-73.10L542-21.30L542-73.10L554.60-73.10L554.60 0L542 0L507.60-51.80ZM601.80-61.30L580.40-61.30L580.40-73.10L636-73.10L636-61.30L614.60-61.30L614.60 0L601.80 0L601.80-61.30ZM718.60-63.85Q728.50-53.30 728.50-36.60Q728.50-19.90 718.55-9.35Q708.60 1.20 692.90 1.20Q677.20 1.20 667.40-9.35Q657.60-19.90 657.60-36.60Q657.60-53.30 667.45-63.85Q677.30-74.40 693-74.40Q708.70-74.40 718.60-63.85ZM715-36.60L715-36.60Q715-48.30 709.05-55.20Q703.10-62.10 693-62.10Q682.90-62.10 676.95-55.20Q671-48.30 671-36.60Q671-24.90 676.95-18Q682.90-11.10 693-11.10L693-11.10Q703-11.10 709-18.05Q715-25 715-36.60ZM752.20-52.70L752.20-52.70Q752.20-62.30 759.45-68.35Q766.70-74.40 778.20-74.40L778.20-74.40Q789.30-74.40 795.90-68.65Q802.50-62.90 802.80-53L802.80-53L790.00-53Q789.80-57.70 786.60-60.35Q783.40-63 778.00-63L778.00-63Q772.10-63 768.55-60.35Q765.00-57.70 765.00-53.10L765.00-53.10Q765.00-45.60 773.90-43.60L773.90-43.60L785.40-41.10Q804.00-37.10 804.00-21.10L804.00-21.10Q804.00-10.90 796.70-4.80Q789.40 1.30 777.30 1.30L777.30 1.30Q765.60 1.30 758.50-4.50Q751.40-10.30 751.20-20.10L751.20-20.10L764.00-20.10Q764.10-15.50 767.60-12.85Q771.10-10.20 777.30-10.20L777.30-10.20Q783.70-10.20 787.45-12.80Q791.20-15.40 791.20-20L791.20-20Q791.20-27.30 782.70-29.10L782.70-29.10L771.10-31.70Q752.20-35.80 752.20-52.70Z"/></svg></a>
-        <p>Tecnología y marketing para espacios de bodas, wedding planners y caterings.</p>
+        <p>Tecnología y marketing para espacios de bodas, wedding planners, caterings y otros proveedores de eventos.</p>
       </div>
       <div class="pie-cols">
         <div><h4>Páginas</h4><ul>
@@ -883,6 +937,25 @@ small.ph-l{ width:75%; height:7px; }
   </div>
   <div class="pie-grande" aria-hidden="true"><svg class="logo" role="img" aria-label="FOREVENTOS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 966.65 126.42"><g transform="translate(-18.68 -13.64) scale(1.2598099999999999)"><path d="M18.02 60.75A42 42 0 0 1 21.64 44.91L38.99 52.64A23 23 0 0 0 37.01 61.32Z" fill="#1C221F"/><path d="M22.72 42.66A42 42 0 0 1 32.85 29.95L45.13 44.45A23 23 0 0 0 39.58 51.41Z" fill="#1C221F"/><path d="M34.8 28.4A42 42 0 0 1 49.44 21.35L54.22 39.74A23 23 0 0 0 46.2 43.6Z" fill="#1C221F"/><path d="M50.71 14.91A48 48 0 0 1 69.29 14.91L64.26 40.42A22 22 0 0 0 55.74 40.42Z" fill="#419F70"/><path d="M70.56 21.35A42 42 0 0 1 85.2 28.4L73.8 43.6A23 23 0 0 0 65.78 39.74Z" fill="#1C221F"/><path d="M87.15 29.95A42 42 0 0 1 97.28 42.66L80.42 51.41A23 23 0 0 0 74.87 44.45Z" fill="#1C221F"/><path d="M98.36 44.91A42 42 0 0 1 101.98 60.75L82.99 61.32A23 23 0 0 0 81.01 52.64Z" fill="#1C221F"/><rect x="18" y="63.93" width="19" height="44.07" rx="1.2" fill="#1C221F"/><rect x="83" y="63.93" width="19" height="44.07" rx="1.2" fill="#1C221F"/></g><path transform="translate(155.15 99.76)" fill="#1C221F" d="M48.10-41.40L48.10-29.90L20.90-29.90L20.90 0L8.10 0L8.10-73.10L53.30-73.10L53.30-61.30L20.90-61.30L20.90-41.40L48.10-41.40ZM137.60-63.85Q147.50-53.30 147.50-36.60Q147.50-19.90 137.55-9.35Q127.60 1.20 111.90 1.20Q96.20 1.20 86.40-9.35Q76.60-19.90 76.60-36.60Q76.60-53.30 86.45-63.85Q96.30-74.40 112-74.40Q127.70-74.40 137.60-63.85ZM134-36.60L134-36.60Q134-48.30 128.05-55.20Q122.10-62.10 112-62.10Q101.90-62.10 95.95-55.20Q90-48.30 90-36.60Q90-24.90 95.95-18Q101.90-11.10 112-11.10L112-11.10Q122-11.10 128-18.05Q134-25 134-36.60ZM188.20-27.30L188.20 0L175.40 0L175.40-73.10L203.30-73.10Q215.80-73.10 222.70-67.10Q229.60-61.10 229.60-50.30L229.60-50.30Q229.60-35.40 216.40-30L216.40-30L230.30 0L216.30 0L203.90-27.30L188.20-27.30ZM203.30-61.70L188.20-61.70L188.20-38.60L203.30-38.60Q209.40-38.60 212.80-41.70Q216.20-44.80 216.20-50.30L216.20-50.30Q216.20-55.70 212.80-58.70Q209.40-61.70 203.30-61.70L203.30-61.70ZM303.80-11.80L303.80 0L258.40 0L258.40-73.10L303.80-73.10L303.80-61.30L271.20-61.30L271.20-42.50L300.40-42.50L300.40-31.20L271.20-31.20L271.20-11.80L303.80-11.80ZM367.40 0L354.20 0L326.60-73.10L340.20-73.10L356.20-31Q358.70-24.10 360.80-16.40L360.80-16.40Q363.20-24.90 365.50-31L365.50-31L381.30-73.10L394.60-73.10L367.40 0ZM465.10-11.80L465.10 0L419.70 0L419.70-73.10L465.10-73.10L465.10-61.30L432.50-61.30L432.50-42.50L461.70-42.50L461.70-31.20L432.50-31.20L432.50-11.80L465.10-11.80ZM507.60-51.80L507.60 0L495.00 0L495.00-73.10L507.70-73.10L542-21.30L542-73.10L554.60-73.10L554.60 0L542 0L507.60-51.80ZM601.80-61.30L580.40-61.30L580.40-73.10L636-73.10L636-61.30L614.60-61.30L614.60 0L601.80 0L601.80-61.30ZM718.60-63.85Q728.50-53.30 728.50-36.60Q728.50-19.90 718.55-9.35Q708.60 1.20 692.90 1.20Q677.20 1.20 667.40-9.35Q657.60-19.90 657.60-36.60Q657.60-53.30 667.45-63.85Q677.30-74.40 693-74.40Q708.70-74.40 718.60-63.85ZM715-36.60L715-36.60Q715-48.30 709.05-55.20Q703.10-62.10 693-62.10Q682.90-62.10 676.95-55.20Q671-48.30 671-36.60Q671-24.90 676.95-18Q682.90-11.10 693-11.10L693-11.10Q703-11.10 709-18.05Q715-25 715-36.60ZM752.20-52.70L752.20-52.70Q752.20-62.30 759.45-68.35Q766.70-74.40 778.20-74.40L778.20-74.40Q789.30-74.40 795.90-68.65Q802.50-62.90 802.80-53L802.80-53L790.00-53Q789.80-57.70 786.60-60.35Q783.40-63 778.00-63L778.00-63Q772.10-63 768.55-60.35Q765.00-57.70 765.00-53.10L765.00-53.10Q765.00-45.60 773.90-43.60L773.90-43.60L785.40-41.10Q804.00-37.10 804.00-21.10L804.00-21.10Q804.00-10.90 796.70-4.80Q789.40 1.30 777.30 1.30L777.30 1.30Q765.60 1.30 758.50-4.50Q751.40-10.30 751.20-20.10L751.20-20.10L764.00-20.10Q764.10-15.50 767.60-12.85Q771.10-10.20 777.30-10.20L777.30-10.20Q783.70-10.20 787.45-12.80Q791.20-15.40 791.20-20L791.20-20Q791.20-27.30 782.70-29.10L782.70-29.10L771.10-31.70Q752.20-35.80 752.20-52.70Z"/></svg></div>
 </footer>
+
+<!-- Aviso del boceto web gratis: aparece a los 12 s (base.js), no en contacto, y si se cierra no vuelve en 7 días -->
+<div class="boceto-pop" data-boceto hidden>
+  <div class="bp-fondo" data-boceto-cerrar></div>
+  <div class="bp-caja" role="dialog" aria-modal="true" aria-labelledby="bpTit">
+    <button class="bp-x" type="button" data-boceto-cerrar aria-label="Cerrar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="bp-vis" aria-hidden="true">
+      <div class="bp-nav"><div class="bp-bar"><i></i><i></i><i></i><span>tunegocio.com</span></div><img src="/boceto/escritorio.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+      <div class="bp-tel"><img src="/boceto/movil.jpg" alt="" width="600" height="1298" loading="lazy" decoding="async"></div>
+      <span class="bp-sello">Boceto</span>
+    </div>
+    <div class="bp-txt">
+      <b id="bpTit">Tu web nueva, gratis y sin compromiso</b>
+      <p>Te preparamos un boceto con tu marca y tus fotos. Si te gusta, seguimos.</p>
+      <a class="bp-si" href="/contacto">Quiero mi boceto <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="bp-no" type="button" data-boceto-cerrar>Ahora no, gracias</button>
+    </div>
+  </div>
+</div>
 <script>
   var REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Textos que pone el script: en inglés si la página es /en (<html lang="en">)
@@ -1112,6 +1185,34 @@ small.ph-l{ width:75%; height:7px; }
   (function(){
     var L = window.FE_LEGAL || {}, el = document.getElementById('feLegal');
     if (el) el.textContent = [L.company, 'NIF ' + L.cif, L.address].filter(Boolean).join(' · ');
+  })();
+
+  /* Aviso del boceto web gratis: a los 12 s en la página, salvo en contacto.
+     Si se cierra (o se pulsa el botón) no vuelve a salir en 7 días */
+  (function(){
+    var pop = document.querySelector('[data-boceto]'); if (!pop) return;
+    if (/\/(contacto|contact)\/?$/.test(location.pathname)) return;
+    var K = 'fe_boceto', DIAS = 7;
+    try { var v = +localStorage.getItem(K); if (v && Date.now() - v < DIAS * 864e5) return; } catch (e) {}
+    var antes = null;
+    function marcar(){ try { localStorage.setItem(K, String(Date.now())); } catch (e) {} }
+    function cerrar(){
+      marcar(); pop.classList.remove('on');
+      document.removeEventListener('keydown', tecla);
+      setTimeout(function(){ pop.hidden = true; if (antes && antes.focus) antes.focus(); }, 450);
+    }
+    function tecla(e){ if (e.key === 'Escape') cerrar(); }
+    function abrir(){
+      if (document.querySelector('#menuMovil.abierto')) return setTimeout(abrir, 4000);
+      antes = document.activeElement;
+      pop.hidden = false;
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ pop.classList.add('on'); }); });
+      document.addEventListener('keydown', tecla);
+      var si = pop.querySelector('.bp-si'); if (si) setTimeout(function(){ si.focus({ preventScroll:true }); }, 300);
+    }
+    [].forEach.call(pop.querySelectorAll('[data-boceto-cerrar]'), function(b){ b.addEventListener('click', cerrar); });
+    pop.querySelector('.bp-si').addEventListener('click', marcar);
+    setTimeout(abrir, 12000);
   })();
 
 </script>

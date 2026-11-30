@@ -3,7 +3,7 @@
     <div class="pie-top">
       <div class="pie-marca">
         <a href="/en" class="pie-logo" aria-label="FOREVENTOS, home">{{logo}}</a>
-        <p>Technology and marketing for wedding venues, wedding planners and caterers.</p>
+        <p>Technology and marketing for wedding venues, wedding planners, caterers and other event suppliers.</p>
       </div>
       <div class="pie-cols">
         <div><h4>Pages</h4><ul>
@@ -21,3 +21,22 @@
   </div>
   <div class="pie-grande" aria-hidden="true">{{logo}}</div>
 </footer>
+
+<!-- Aviso del boceto web gratis: aparece a los 12 s (base.js), no en contacto, y si se cierra no vuelve en 7 días -->
+<div class="boceto-pop" data-boceto hidden>
+  <div class="bp-fondo" data-boceto-cerrar></div>
+  <div class="bp-caja" role="dialog" aria-modal="true" aria-labelledby="bpTit">
+    <button class="bp-x" type="button" data-boceto-cerrar aria-label="Close">{{i:cerrar}}</button>
+    <div class="bp-vis" aria-hidden="true">
+      <div class="bp-nav"><div class="bp-bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div><img src="/boceto/escritorio.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+      <div class="bp-tel"><img src="/boceto/movil.jpg" alt="" width="600" height="1298" loading="lazy" decoding="async"></div>
+      <span class="bp-sello">Draft</span>
+    </div>
+    <div class="bp-txt">
+      <b id="bpTit">Your new website, free and with no commitment</b>
+      <p>We prepare a draft with your brand and your photos. If you like it, we carry on.</p>
+      <a class="bp-si" href="/en/contact">I want my draft {{i:flecha}}</a>
+      <button class="bp-no" type="button" data-boceto-cerrar>Not now, thanks</button>
+    </div>
+  </div>
+</div>
