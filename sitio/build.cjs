@@ -15,12 +15,12 @@ const must = (cond, msg) => { if (!cond) { console.error('FALLO:', msg); process
 const PAGES = [
   {
     file: 'inicio.html', dir: '', path: '/',
-    title: 'FOREVENTOS · Tecnología y marketing para vender más eventos',
+    title: 'FOREVENTOS · Marketing y automatizaciones para eventos y bodas',
     desc: 'Webs, gestión comercial, Google, redes sociales y desarrollo a medida para espacios de bodas, wedding planners, caterings, fotógrafos y otros proveedores de eventos.',
     css: ['inicio.css'], js: ['hero.js', 'testimonios.js'],
     en: {
       dir: 'en', path: '/en',
-      title: 'FOREVENTOS · Technology and marketing to sell more events',
+      title: 'FOREVENTOS · Marketing and automation for events and weddings',
       desc: 'Websites, sales management, Google, social media and custom development for wedding venues, wedding planners, caterers and other event suppliers.',
     },
   },
