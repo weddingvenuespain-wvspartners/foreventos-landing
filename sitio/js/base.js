@@ -107,7 +107,7 @@
 
   /* Titulares .split: se parten en palabras para que suban una a una */
   (function(){
-    [].forEach.call(document.querySelectorAll('.split'), function(h){
+    [].forEach.call(document.querySelectorAll('.split-off'), function(h){
       var i = 0, last = null;
       (function walk(node){
         [].slice.call(node.childNodes).forEach(function(n){
@@ -253,5 +253,12 @@
     }
     [].forEach.call(pop.querySelectorAll('[data-boceto-cerrar]'), function(b){ b.addEventListener('click', cerrar); });
     pop.querySelector('.bp-si').addEventListener('click', marcar);
-    setTimeout(abrir, 12000);
+    var imgs = [].slice.call(pop.querySelectorAll('img[data-src]')), listas = null;
+    function cargar(){
+      if (listas) return listas;
+      listas = Promise.all(imgs.map(function(im){ im.src = im.getAttribute('data-src'); return im.decode ? im.decode().catch(function(){}) : null; }));
+      return listas;
+    }
+    setTimeout(cargar, 6000);
+    setTimeout(function(){ cargar().then(abrir); }, 12000);
   })();

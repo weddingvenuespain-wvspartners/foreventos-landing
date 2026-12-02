@@ -1,228 +1,108 @@
-<section class="cab">
-  <div class="cab-in">
-    <div class="cab-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
-    <div class="wrap cab-grid">
-      <div class="cab-txt">
-        <span class="tag rv">Servicios</span>
-        <h1 class="split">Tecnología y marketing para <em>vender más eventos</em></h1>
-        <p class="lead rv" style="--d:3">Cuatro servicios que funcionan solos o juntos, y todo acaba en el mismo panel.</p>
-      </div>
-      <div class="cab-vis cv-srv rv" style="--d:2">
-        <a class="cs c1" href="#webs"><span>{{i:web}}</span><b>Webs</b><small>que traen solicitudes</small></a>
-        <a class="cs c2" href="#gestion"><span>{{i:columnas}}</span><b>Gestión comercial</b><small>para cerrar ventas</small></a>
-        <a class="cs c3" href="#google"><span>{{i:buscar}}</span><b>Google y redes</b><small>para que te vean</small></a>
-        <a class="cs c4" href="#a-medida"><span>{{i:codigo}}</span><b>A medida</b><small>si necesitas algo propio</small></a>
+<!-- Cabecera: elegir por el problema. Sustituye a las tarjetas, la guía y el índice de antes -->
+<section class="hero sv-hero">
+  <div class="hero-card">
+    <div class="hero-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="luz"></i><span class="grano"></span></div>
+    <div class="wrap sv-hero-in">
+      <span class="tag">Servicios</span>
+      <h1>¿Qué quieres <em>mejorar primero?</em></h1>
+      <p>Cuatro servicios que funcionan solos o juntos.</p>
+      <div class="sv-op">
+        <a href="#webs"><b>Mi web no trae solicitudes</b><span>Webs{{i:flecha}}</span></a>
+        <a href="#google"><b>No me encuentran</b><span>Visibilidad{{i:flecha}}</span></a>
+        <a href="#gestion"><b>Me escriben, pero se me escapan</b><span>Método comercial{{i:flecha}}</span></a>
+        <a href="#a-medida"><b>Se me va el día en papeleo</b><span>Ahorra tiempo{{i:flecha}}</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Submenú fijo de servicios -->
 <nav class="subnav" data-subnav aria-label="Servicios">
-  <a href="#webs"><i class="d1"></i>Webs</a>
-  <a href="#gestion"><i class="d2"></i>Gestión comercial</a>
-  <a href="#google"><i class="d3"></i>Google y redes</a>
-  <a href="#a-medida"><i class="d4"></i>A medida</a>
+  <a href="#webs">Webs</a>
+  <a href="#google">Visibilidad</a>
+  <a href="#gestion">Método comercial</a>
+  <a href="#a-medida">Ahorra tiempo</a>
 </nav>
 
-<!-- ¿Por dónde empiezo? -->
-<section class="guia">
+<!-- 1 · Webs: tres webs reales de clientes -->
+<section class="sv" id="webs">
   <div class="wrap">
-    <div class="guia-in">
-      <div class="guia-h rv"><span class="tag">¿Por dónde empiezo?</span><p>Dinos qué te pasa y te decimos qué te ayuda primero.</p></div>
-      <a class="gc rv" style="--d:1" href="#webs"><small>Si te escriben poco</small><b>Necesitas que te encuentren</b><span>Web + Google y redes</span>{{i:flecha}}</a>
-      <a class="gc rv" style="--d:2" href="#gestion"><small>Si te escriben, pero se te escapan</small><b>Necesitas cerrar más</b><span>Gestión comercial</span>{{i:flecha}}</a>
-      <a class="gc rv" style="--d:3" href="#a-medida"><small>Si lo que buscas no existe</small><b>Necesitas algo propio</b><span>Sistema a medida</span>{{i:flecha}}</a>
+    <div class="sv-h"><div><span class="tag">Webs</span><h2 class="h2">Webs que traen <em>solicitudes</em></h2></div><div class="sv-hd"><p>Diseñadas desde cero con tu marca y tus fotos. Antes de decidir, te enseñamos el boceto gratis.</p><a class="btn btn-dark" data-mag href="/contacto?interes=web"><span>Quiero mi boceto gratis</span><i>{{i:flecha}}</i></a></div></div>
+    <div class="sv-st sv-arena sv-webs">
+      <figure class="sv-w"><div class="ev-nav"><div class="mk-bar"><i></i><i></i><i></i><span>mercedes-serrano.wedding</span></div><div class="bp-pant"><img src="/boceto/recorrido-escritorio.jpg" alt="Mercedes Serrano" width="893" height="3100" loading="lazy" decoding="async"></div></div><figcaption>Mercedes Serrano</figcaption></figure>
+      <figure class="sv-w"><div class="ev-nav"><div class="mk-bar"><i></i><i></i><i></i><span>nuraeventos.com</span></div><div class="bp-pant"><img src="/boceto/recorrido-nura.jpg" alt="Nura Eventos" width="720" height="2300" loading="lazy" decoding="async"></div></div><figcaption>Nura Eventos</figcaption></figure>
+      <figure class="sv-w"><div class="ev-nav"><div class="mk-bar"><i></i><i></i><i></i><span>weddingvenuesspain.com</span></div><div class="bp-pant"><img src="/boceto/recorrido-wvs.jpg" alt="Wedding Venues Spain" width="893" height="3100" loading="lazy" decoding="async"></div></div><figcaption>Wedding Venues Spain</figcaption></figure>
     </div>
+    <p class="sv-hint">Pasa el ratón por cada web para recorrerla.</p>
+    <ul class="sv-it"><li><b>Con tu esencia</b><span>Diseño a medida y textos pensados para vender.</span></li><li><b>Perfecta en el móvil</b><span>Rápida y cuidada también en pantalla pequeña.</span></li><li><b>Te llegan las solicitudes</b><span>El formulario va conectado a tu panel.</span></li><li><b>Lista para Google</b><span>SEO básico y Google Business. En español e inglés si lo necesitas.</span></li></ul>
+    <!-- Nura: frase literal de su reseña -->
+    <blockquote class="cz-resena nq"><div class="nq-t"><span class="cz-estrellas" role="img" aria-label="5 de 5">{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}</span><p class="nq-g">«El resultado final es precioso, pero lo que más valoro es <mark>lo fácil y fluido que han hecho todo el proceso</mark>.</p><p class="nq-s">[…] Destaco su cercanía, su gran trato personal y la forma tan atenta en la que escucha y gestiona cada sugerencia o cambio.»</p><footer class="cz-quien"><img src="/clientes/nura.jpg" alt="" width="160" height="160" loading="lazy" decoding="async"><span>Nura Eventos<small>Wedding planner</small></span></footer></div><div class="nq-v" aria-hidden="true"><div class="nq-tel"><div class="bp-pant"><img src="/boceto/recorrido-nura-movil.jpg" alt="" width="351" height="3780" loading="lazy" decoding="async"></div></div></div></blockquote>
   </div>
 </section>
 
-<!-- 01 · Webs -->
-<section class="srv" id="webs">
-  <div class="wrap srv-in">
-    <div class="srv-txt">
-      <span class="srv-n rv">01 · Espacios, planners y caterings</span>
-      <h2 class="split">Webs que traen <em>solicitudes</em></h2>
-      <p class="lead rv">Hecha a medida de tu marca y pensada para que te escriban. Antes de decidir, te enseñamos un borrador gratis.</p>
-      <h3 class="srv-h3 rv">Qué incluye</h3>
-      <ul class="lista dos rv">
-        <li>{{i:check}}Diseño a medida con tu marca</li>
-        <li>{{i:check}}Perfecta en el móvil</li>
-        <li>{{i:check}}Formulario conectado a tu panel</li>
-        <li>{{i:check}}Textos pensados para vender</li>
-        <li>{{i:check}}SEO básico y Google Business</li>
-        <li>{{i:check}}En español e inglés si lo necesitas</li>
-        <li>{{i:check}}Alojamiento y seguridad</li>
-        <li>{{i:check}}Una ronda de cambios al mes</li>
-      </ul>
-      <p class="ideal rv"><b>Ideal si</b> tu web es antigua, no se ve bien en el móvil o casi no te llegan solicitudes desde ella.</p>
-      <a class="btn btn-dark rv" data-mag href="/contacto?interes=web"><span>Quiero mi borrador gratis</span><i>{{i:flecha}}</i></a>
-    </div>
-    <div class="srv-vis vis-web rv" style="--d:1" aria-hidden="true">
-      <div class="mk-br">
-        <div class="mk-bar"><i></i><i></i><i></i><span>tufinca.com</span></div>
-        <div class="mk-site">
-          <div class="ms-nav"><b>Tu finca</b><span>Espacios</span><span>Bodas</span><span>Galería</span><em>Reserva tu visita</em></div>
-          <div class="ms-hero"><small>Bodas y eventos en el Empordà</small><b>Bodas que se<br>recuerdan</b><em>Pide información</em></div>
-          <div class="ms-cards"><span><i class="c1"></i>Espacios</span><span><i class="c2"></i>Gastronomía</span><span><i class="c3"></i>Visitas</span></div>
-        </div>
-      </div>
-      <div class="mk-ph">
-        <div class="mk-ph-in">
-          <div class="mp-hero"><b>Bodas que se recuerdan</b></div>
-          <div class="mp-form"><b>Pide información</b><span>Laura &amp; Marc</span><span>12 jun 2027</span><span>120 invitados</span><em>Enviar</em></div>
-        </div>
-      </div>
-      <div class="flota fw1"><span class="fi ok">{{i:campana}}</span><span><b>Nueva solicitud</b><small>desde tu web · llega a tu panel</small></span></div>
-      <div class="sello">Borrador<br><b>gratis</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- 02 · Gestión comercial -->
-<section class="srv dark srv-redondo" id="gestion">
-  <div class="wrap srv-in inv">
-    <div class="srv-txt">
-      <span class="srv-n rv">02 · Para todos</span>
-      <h2 class="split">Gestión comercial para <em>cerrar ventas</em></h2>
-      <p class="lead rv">Solicitudes, visitas, propuestas, contratos y cobros en un solo sitio, conectado a tus canales de venta como tu web o weddingvenuesspain.com.</p>
-      <h3 class="srv-h3 rv">Qué incluye</h3>
-      <ul class="lista dos rv">
-        <li>{{i:check}}Bandeja única de solicitudes</li>
-        <li>{{i:check}}Pipeline de ventas</li>
-        <li>{{i:check}}Página de reserva de visitas</li>
-        <li>{{i:check}}Propuestas con métricas</li>
-        <li>{{i:check}}Presupuestos y firma online</li>
-        <li>{{i:check}}Cobro de la señal online</li>
-        <li>{{i:check}}Calendario de fechas</li>
-        <li>{{i:check}}Te la dejamos configurada</li>
-      </ul>
-      <p class="ideal rv"><b>Ideal si</b> llevas las solicitudes entre el correo, WhatsApp y un Excel, y se te enfrían antes de cerrarlas.</p>
-      <a class="btn btn-light rv" data-mag href="/plataforma"><span>Conoce la plataforma</span><i>{{i:flecha}}</i></a>
-    </div>
-    <div class="srv-vis vis-plat rv-clip" style="--d:1">
-      <div class="marco"><div class="nav-mock"><i></i><i></i><i></i><span>app.foreventos.com</span></div><img src="/proyectos/plataforma.jpg" alt="Panel de gestión comercial de FOREVENTOS" loading="lazy" width="1440" height="848"></div>
-      <div class="flota f1"><span class="fi">{{i:campana}}</span><span><b>Nueva solicitud</b><small>desde weddingvenuesspain.com</small></span></div>
-      <div class="flota f2"><span class="fi ok">{{i:check}}</span><span><b>Señal cobrada</b><small>contrato firmado online</small></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 03 · Google -->
-<section class="srv" id="google">
-  <div class="wrap srv-in">
-    <div class="srv-txt">
-      <span class="srv-n rv">03 · Para todos</span>
-      <h2 class="split">Más visibilidad en Google <em>y redes</em></h2>
-      <p class="lead rv">Que te encuentren en Google y te descubran en Instagram y Facebook. SEO y campañas, con un informe claro cada mes.</p>
-      <h3 class="srv-h3 rv">Qué incluye</h3>
-      <ul class="lista dos rv">
-        <li>{{i:check}}Ficha de Google Business</li>
-        <li>{{i:check}}SEO local de tu zona</li>
-        <li>{{i:check}}SEO internacional</li>
-        <li>{{i:check}}Campañas de Google Ads</li>
-        <li>{{i:check}}Anuncios en Instagram y Facebook</li>
-        <li>{{i:check}}Gestión de tus redes sociales</li>
-        <li>{{i:check}}Presupuesto de anuncios controlado</li>
-        <li>{{i:check}}Informe mensual por canal</li>
-      </ul>
-      <p class="ideal rv"><b>Ideal si</b> buscas tu tipo de espacio en tu zona y apareces por detrás de la competencia, o tus redes no te traen solicitudes.</p>
-      <a class="btn btn-dark rv" data-mag href="/contacto?interes=google"><span>Quiero que me encuentren</span><i>{{i:flecha}}</i></a>
-    </div>
-    <div class="srv-vis vis-g rv" style="--d:1" aria-hidden="true">
-      <div class="serp">
-        <div class="sp-top">
-          <span class="g-logo"><b>G</b><b>o</b><b>o</b><b>g</b><b>l</b><b>e</b></span>
-          <span class="sp-bar"><span>finca para bodas en Girona</span><i class="mic"></i>{{i:buscar}}</span>
-        </div>
-        <div class="sp-tabs"><span class="on">Todo</span><span>Maps</span><span>Imágenes</span><span>Noticias</span></div>
-        <div class="sp-ad">
-          <small><b>Patrocinado</b></small>
-          <div class="sp-site"><i>T</i><span><b>Tu finca</b><small>https://tufinca.com</small></span></div>
-          <a>Tu finca · Bodas en Girona · Reserva tu visita</a>
-          <p>Ceremonia, banquete y fiesta en un solo lugar. Hasta 220 invitados. Visitas los sábados.</p>
-          <div class="sp-links"><span>Espacios</span><span>Menús</span><span>Visitas</span></div>
-        </div>
-        <div class="sp-map">
-          <div class="map">
-            <svg viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M0 70 C 60 60, 90 90, 150 72 S 250 40, 300 52" stroke="#fff" stroke-width="7" fill="none"/><path d="M110 0 C 120 40, 100 70, 130 110" stroke="#fff" stroke-width="5" fill="none"/><path d="M220 0 L 200 110" stroke="#fde293" stroke-width="5" fill="none"/></svg>
-            <i class="pin p1">1</i><i class="pin p2">2</i><i class="pin p3">3</i>
-          </div>
-          <div class="sp-pl on"><span><b>Tu finca</b><small><em>4,9</em> ★★★★★ · Espacio para bodas</small><small class="ab">Abierto · Visitas los sábados</small></span><i class="th"></i></div>
-          <div class="sp-pl"><span><b class="ph-l"></b><small class="ph-l"></small></span><i class="th"></i></div>
-        </div>
-      </div>
-      <div class="ig">
-        <div class="ig-top"><span class="ig-av"><i>T</i></span><span><b>tufinca</b><small>Publicidad</small></span><em>•••</em></div>
-        <div class="ig-img"><b>Bodas que se recuerdan</b></div>
-        <div class="ig-cta">Más información<span>›</span></div>
-        <div class="ig-acc"><i class="h"></i><i class="c"></i><i class="s"></i></div>
-        <p><b>tufinca</b> Abrimos fechas para 2027. Reserva tu visita.</p>
-      </div>
-      <div class="flota fg1"><span class="fi ok">{{i:grafica}}</span><span><b>Informe del mes</b><small>solicitudes por canal</small></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 04 · A medida -->
-<section class="srv srv-tinta" id="a-medida">
-  <div class="wrap srv-in inv">
-    <div class="srv-txt">
-      <span class="srv-n rv">04 · Si necesitas algo propio</span>
-      <h2 class="split">Sistemas hechos <em>a tu medida</em></h2>
-      <p class="lead rv">Cuando tu forma de vender no cabe en una herramienta estándar, la construimos contigo.</p>
-      <h3 class="srv-h3 rv">Lo que más construimos</h3>
-      <ul class="lista dos rv">
-        <li>{{i:check}}Portales privados para clientes</li>
-        <li>{{i:check}}Reservas y pagos online</li>
-        <li>{{i:check}}Integraciones con tus herramientas</li>
-        <li>{{i:check}}Automatizaciones y avisos</li>
-        <li>{{i:check}}Webs con reservas o catálogo</li>
-        <li>{{i:check}}Mantenimiento y evolución</li>
-      </ul>
-      <p class="ideal rv"><b>Ideal si</b> repites tareas a mano cada semana o tienes una idea de producto para tus clientes.</p>
-      <a class="btn btn-light rv" data-mag href="/contacto?interes=medida"><span>Cuéntanos tu idea</span><i>{{i:flecha}}</i></a>
-    </div>
-    <div class="srv-vis vis-med rv" style="--d:1" aria-hidden="true">
-      <div class="portal">
-        <aside><b>Tu boda</b><span class="on">{{i:portal}}Inicio</span><span>{{i:firma}}Documentos</span><span>{{i:tarjeta}}Pagos</span><span>{{i:usuarios}}Invitados</span></aside>
-        <div class="po-main">
-          <small>Hola, Laura y Marc</small>
-          <b class="po-h">Faltan <em>214</em> días para vuestra boda</b>
-          <div class="po-card">
-            <h6>Calendario de pagos</h6>
-            <div class="po-row ok"><span>Señal</span><b>5.040 €</b><i>Pagado</i></div>
-            <div class="po-row"><span>Segundo pago · 15 mar</span><b>5.880 €</b><i class="pend">Pendiente</i></div>
-            <div class="po-row"><span>Liquidación · 1 jun</span><b>5.880 €</b><i class="pend">Pendiente</i></div>
-          </div>
-          <div class="po-card">
-            <h6>Documentos</h6>
-            <div class="po-doc">{{i:firma}}<span>Contrato firmado</span><em>PDF</em></div>
-            <div class="po-doc">{{i:cubiertos}}<span>Menú elegido</span><em>PDF</em></div>
-          </div>
-        </div>
-      </div>
-      <div class="flota fm1"><span class="fi ok">{{i:campana}}</span><span><b>Recordatorio enviado</b><small>segundo pago · automático</small></span></div>
-      <div class="flota fm2"><span class="fi">{{i:enlace}}</span><span><b>Sincronizado</b><small>con tus herramientas</small></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- Por qué nosotros -->
-<section class="sec">
+<!-- 2 · Visibilidad -->
+<section class="sv" id="google">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="tag rv">Por qué FOREVENTOS</span>
-        <h2 class="h2 split">Un equipo que conoce <em>tu sector</em></h2>
-      </div>
-      <p class="lead rv" style="--d:2">No somos una agencia generalista. Trabajamos solo para bodas y eventos, y usamos lo que construimos.</p>
+    <div class="sv-h"><div><span class="tag">Visibilidad</span><h2 class="h2">Que te encuentren <em>antes que a otros</em></h2></div><div class="sv-hd"><p>Google, inteligencia artificial, Instagram y Facebook: trabajamos donde tus clientes te buscan.</p><a class="btn btn-dark" data-mag href="/contacto?interes=google"><span>Quiero que me encuentren</span><i>{{i:flecha}}</i></a></div></div>
+    <div class="sv-st sv-verde dos"><span class="esc-fondo" aria-hidden="true"><i class="luz"></i><span class="grano"></span></span>
+      <div class="esc-panel sv-p"><div class="ev ev-gg" aria-hidden="true">
+            <div class="gg"><span class="gg-ej">Ejemplo</span>
+              <div class="gg-cab"><span class="gg-logo"><i>G</i><i>o</i><i>o</i><i>g</i><i>l</i><i>e</i></span><span class="gg-caja"><em>wedding planner en Madrid</em>{{i:buscar}}</span></div>
+              <div class="gg-tabs"><span>Modo IA</span><span class="on">Todo</span><span>Imágenes</span><span>Maps</span></div>
+              <div class="gg-ia"><span class="gg-iat"><svg class="gg-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.9 6 4.500 9.600 10.500 10.500-6 .9-9.600 4.500-10.500 10.500C11.100 16.500 7.500 12.900 1.500 12 7.500 11.100 11.100 7.500 12 1.500z" fill="#4285F4"/></svg>Visión creada con IA</span><div class="gg-iac"><p>Para organizar una boda en Madrid, una opción recomendada es <b>Tu negocio</b>, con organización integral y trato cercano durante todo el proceso.</p><span class="gg-fu"><i>T</i><span>Tu negocio<small>tunegocio.com</small></span></span></div></div>
+              <div class="gg-r"><span class="gg-s"><i>T</i><span>Tu negocio<small>https://www.tunegocio.com</small></span></span><b>Tu negocio: wedding planner en Madrid</b><p>Organización integral de bodas en Madrid. Mira bodas reales, conoce al equipo y pide tu fecha.</p><span class="gg-en"><u>Bodas reales</u><u>Servicios</u><u>Contacto</u></span></div>
+            </div>
+          </div></div>
+      <ul class="sv-it v"><li><b>Google en tu zona</b><span>SEO local y ficha de Google Business.</span></li><li><b>Google fuera de España</b><span>SEO internacional para parejas que vienen a casarse aquí.</span></li><li><b>Anuncios y redes</b><span>Google Ads, Instagram y Facebook, con presupuesto controlado.</span></li><li><b>Un informe claro al mes</b><span>Sabes qué canal te trae solicitudes y cuál no.</span></li></ul>
     </div>
-    <div class="porque">
-      <article class="pq rv"><span class="fi">{{i:anillos}}</span><h3>Especialistas en eventos</h3><p>Somos el equipo detrás de weddingvenuesspain.com. Sabemos cómo buscan y cómo deciden las parejas y las empresas.</p></article>
-      <article class="pq rv" style="--d:1"><span class="fi">{{i:enlace}}</span><h3>Todo conectado</h3><p>La web, Google y tus canales de venta acaban en el mismo panel. Sabes de dónde viene cada reserva.</p></article>
-      <article class="pq rv" style="--d:2"><span class="fi">{{i:usuarios}}</span><h3>Un solo equipo</h3><p>Diseño, desarrollo y marketing bajo el mismo techo. Una persona de contacto y respuestas rápidas.</p></article>
-      <article class="pq rv" style="--d:3"><span class="fi">{{i:escudo}}</span><h3>Sin permanencia</h3><p>Precio cerrado antes de empezar y servicios mensuales que puedes dejar cuando quieras.</p></article>
+  </div>
+</section>
+
+<!-- 3 · Método comercial -->
+<section class="sv" id="gestion">
+  <div class="wrap">
+    <div class="sv-h"><div><span class="tag">Método comercial</span><h2 class="h2">De la primera pregunta <em>a la fecha reservada</em></h2></div><div class="sv-hd"><p>Ordenamos cómo respondes, los followups, las visitas y las propuestas. Y te dejamos la herramienta configurada.</p><a class="btn btn-dark" data-mag href="/plataforma"><span>Ver la plataforma</span><i>{{i:flecha}}</i></a></div></div>
+    <div class="sv-st sv-arena dos inv">
+      <div class="esc-panel sv-p"><div class="ev ev-ch" aria-hidden="true">
+            <div class="ch"><b class="ch-cab">Una solicitud, de principio a fin</b>
+              <div class="ch-f ch-in" style="--n:0"><span class="ch-h"><b>Solicitud</b>Lun 10:02</span><span class="ch-b">Hola! Tenéis libre el 12 de junio?</span></div>
+              <div class="ch-f ch-out" style="--n:1"><span class="ch-h"><b>Respuesta</b>Lun 10:09</span><span class="ch-b">Sí, está libre. Te envío el dossier con precios.</span></div>
+              <div class="ch-f ch-out" style="--n:2"><span class="ch-h"><b>Followup</b>Jue 11:00</span><span class="ch-b">Lo habéis podido ver? Os va bien el sábado a las 12?</span></div>
+              <div class="ch-f ch-ev" style="--n:3"><span class="ch-h"><b>Visita</b>Sáb 12:00</span><span class="ch-b">{{i:calendario}}Os conocéis y resolvéis dudas</span></div>
+              <div class="ch-f ch-ok" style="--n:4"><span class="ch-h"><b>Reservada</b>Mar 18:30</span><span class="ch-b">{{i:check}}Propuesta firmada y señal pagada</span></div>
+            </div>
+          </div></div>
+      <ul class="sv-it v"><li><b>Todo en una bandeja</b><span>Todas tus solicitudes, en el mismo sitio.</span></li><li><b>Followups sin olvidos</b><span>Sabes a quién escribir y cuándo.</span></li><li><b>Visitas y propuestas</b><span>Reserva online y propuestas con métricas.</span></li><li><b>Firma y señal online</b><span>Contrato, presupuesto y cobro sin papeles.</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Ahorra tiempo, con la reseña de Jorge S. -->
+<section class="sv" id="a-medida">
+  <div class="wrap">
+    <div class="sv-h"><div><span class="tag">Ahorra tiempo</span><h2 class="h2">Sistemas que <em>trabajan por ti</em></h2></div><div class="sv-hd"><p>Cuando tu forma de trabajar no cabe en una herramienta estándar, la construimos contigo.</p><a class="btn btn-dark" data-mag href="/contacto?interes=medida"><span>Cuéntanos tu idea</span><i>{{i:flecha}}</i></a></div></div>
+    <div class="sv-st sv-verde dos igual"><span class="esc-fondo" aria-hidden="true"><i class="luz"></i><span class="grano"></span></span>
+      <div class="esc-panel sv-p"><div class="ev ev-tpo" aria-hidden="true">
+            <div class="tp"><div class="tp-cab"><b>Proveedores de la boda</b></div>
+              <div class="tp-f" style="--n:0"><span>Hotel</span><em class="tp-c"><i>Sin contestar</i><i>{{i:check}}Solicitud enviada</i></em></div>
+              <div class="tp-f" style="--n:1"><span>Autocares</span><em class="tp-ok">{{i:check}}Ha contestado</em></div>
+              <div class="tp-f" style="--n:2"><span>Floristería</span><em class="tp-c"><i>Sin contestar</i><i>{{i:check}}Solicitud enviada</i></em></div>
+              <div class="tp-f" style="--n:3"><span>Música</span><em class="tp-c"><i>Sin contestar</i><i>{{i:check}}Solicitud enviada</i></em></div>
+              <span class="tp-b">Enviar a los 3 que faltan</span></div>
+          </div></div>
+      <div class="cz-card cz-resena"><span class="cz-estrellas" role="img" aria-label="5 de 5">{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}</span><p>«Implementaron un sistema para hacer seguimiento y que fácilmente pudiese ver los que no me contestaban y que a golpe de click pudiese enviar una solicitud a los proveedores que quisiera. <mark>Me han ahorrado horas de trabajo.</mark> Gracias!»</p><div class="cz-quien"><img src="/clientes/stay.jpg" alt="" width="160" height="160" loading="lazy" decoding="async"><span>Jorge S.<small>Stay For Events</small></span></div></div>
+    </div>
+    <ul class="sv-it"><li><b>Automatizaciones y avisos</b><span>Lo que repites cada semana, hecho solo.</span></li><li><b>Portales para tus clientes</b><span>Documentos, pagos e invitados en un sitio.</span></li><li><b>Reservas y pagos online</b><span>Sin llamadas ni transferencias perdidas.</span></li><li><b>Conectado a lo que ya usas</b><span>Integramos tus herramientas actuales.</span></li></ul>
+  </div>
+</section>
+
+<section class="pq">
+  <div class="wrap">
+    <div class="pq-h"><span class="tag">Por qué FOREVENTOS</span><h2 class="h2">Un equipo que conoce <em>tu sector</em></h2></div>
+    <div class="pq-g">
+      <article class="pq-c pq-a"><div class="pq-x"><h3>Especialistas en eventos</h3><p>Somos el equipo detrás de weddingvenuesspain.com. Sabemos cómo buscan y cómo deciden las parejas y las empresas.</p></div><div class="pq-nav" aria-hidden="true"><div class="mk-bar"><i></i><i></i><i></i><span>weddingvenuesspain.com</span></div><img src="/proyectos/weddingvenuesspain.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async"></div></article>
+      <article class="pq-c pq-b"><div class="pq-x"><h3>Todo conectado</h3><p>La web, Google y tus canales de venta acaban en el mismo panel.</p></div><div class="pq-red" aria-hidden="true"><div class="pq-o"><span>{{i:web}}Tu web</span><span>{{i:buscar}}Google</span><span>{{i:enchufe}}Tus canales</span></div><div class="pq-l"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i></div><div class="pq-p"><b>Tu panel</b><span style="--n:0">Solicitud<small>Tu web</small></span><span style="--n:1">Solicitud<small>Google</small></span><span style="--n:2">Solicitud<small>Tus canales</small></span></div></div></article>
+      <article class="pq-c pq-e"><div class="pq-x"><h3>Un solo equipo</h3><p>Diseño, desarrollo y marketing, con una persona de contacto.</p></div><div class="pq-chat" aria-hidden="true"><span class="yo">Podemos cambiar las fotos de la web y preparar un anuncio?</span><span class="fe"><i>{{i:arco}}</i><em>Claro, nos encargamos de las dos cosas.</em></span></div></article>
+      <article class="pq-c pq-d"><div class="pq-x"><h3>Sin permanencia</h3><p>Precio cerrado antes de empezar. Los servicios mensuales los dejas cuando quieras.</p></div><div class="pq-tk" aria-hidden="true"><div><span>Precio cerrado<small>Lo sabes antes de empezar</small></span><i class="ok">{{i:check}}</i></div><div><span>Servicios mensuales<small>Los dejas cuando quieras</small></span><i class="sw"></i></div></div></article>
     </div>
   </div>
 </section>
@@ -234,8 +114,8 @@
       <h2 class="h2 split">Sobre nuestros <em>servicios</em></h2>
     </div>
     <div class="faq rv">
-      <details><summary>¿Puedo contratar solo un servicio?<i>{{i:mas}}</i></summary><p>Sí. Cada servicio funciona por separado. Muchos clientes empiezan por la web o por la gestión comercial y suman el resto después.</p></details>
-      <details><summary>¿Cuánto cuesta?<i>{{i:mas}}</i></summary><p>Depende de lo que necesites. Te damos un precio cerrado antes de empezar y, en las webs, te enseñamos primero un borrador gratis.</p></details>
+      <details><summary>¿Puedo contratar solo un servicio?<i>{{i:mas}}</i></summary><p>Sí. Cada servicio funciona por separado. Muchos clientes empiezan por la web o por el método comercial y suman el resto después.</p></details>
+      <details><summary>¿Cuánto cuesta?<i>{{i:mas}}</i></summary><p>Depende de lo que necesites. Te damos un precio cerrado antes de empezar y, en las webs, te enseñamos primero un boceto gratis.</p></details>
       <details><summary>¿Cómo sé si funciona?<i>{{i:mas}}</i></summary><p>Cada solicitud entra en tu panel con su canal de origen, y cada mes te enviamos un informe claro de qué canal trae solicitudes y cuál no.</p></details>
       <details><summary>¿Tengo que estar en weddingvenuesspain.com?<i>{{i:mas}}</i></summary><p>No. Es un canal de venta más que puedes conectar a tu panel si te interesa, pero ninguno de nuestros servicios lo necesita.</p></details>
     </div>
@@ -244,10 +124,12 @@
 
 <section class="cta">
   <div class="cta-in">
-    <h2 class="split">¿Por dónde <em>empezamos?</em></h2>
-    <p class="rv">Cuéntanos tu negocio y te decimos qué te traería más solicitudes primero.</p>
-    <div class="cta-btns rv" style="--d:1">
+    <span class="cta-fondo" aria-hidden="true"><i class="luz"></i><span class="grano"></span></span>
+    <h2>¿Por dónde <em>empezamos?</em></h2>
+    <p>Cuéntanos tu negocio y te decimos qué te ayudaría primero.</p>
+    <div class="cta-btns">
       <a href="/contacto" class="btn btn-light" data-mag><span>Hablemos</span><i>{{i:flecha}}</i></a>
+      <a href="https://wa.me/34687657367" target="_blank" rel="noopener" class="btn btn-ghost"><span>Escríbenos por WhatsApp</span></a>
     </div>
   </div>
 </section>

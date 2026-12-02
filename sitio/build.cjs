@@ -27,12 +27,12 @@ const PAGES = [
   {
     file: 'servicios.html', dir: 'servicios', path: '/servicios',
     title: 'Servicios · FOREVENTOS',
-    desc: 'Webs que traen solicitudes, gestión comercial para cerrar ventas, Google y redes sociales y sistemas a medida para el sector de bodas y eventos.',
-    css: ['paginas.css'], js: [],
+    desc: 'Webs que traen solicitudes, visibilidad en Google y redes, método comercial para cerrar ventas y sistemas que ahorran tiempo, para bodas y eventos.',
+    css: ['inicio.css', 'paginas.css', 'servicios.css'], js: ['servicios.js'],
     en: {
       dir: 'en/services', path: '/en/services',
       title: 'Services · FOREVENTOS',
-      desc: 'Websites that bring in enquiries, sales management to close bookings, Google and social media, and custom systems for the wedding and events industry.',
+      desc: 'Websites that bring in enquiries, visibility on Google and social media, a sales method to close bookings and time-saving systems for weddings and events.',
     },
   },
   {
@@ -50,7 +50,7 @@ const PAGES = [
     file: 'proyectos.html', dir: 'proyectos', path: '/proyectos',
     title: 'Proyectos · FOREVENTOS',
     desc: 'Webs, portales y plataformas que hemos construido para el sector de bodas y eventos.',
-    css: ['paginas.css'], js: [],
+    css: ['inicio.css', 'paginas.css', 'servicios.css', 'proyectos.css'], js: ['servicios.js', 'proyectos.js'],
     en: {
       dir: 'en/projects', path: '/en/projects',
       title: 'Projects · FOREVENTOS',
@@ -104,7 +104,7 @@ const icons = require('./iconos.cjs')
 const logo = fs.readFileSync(path.join(ROOT, 'branding/exports/foreventos-lockup.svg'), 'utf8')
   .replace(/ width="[^"]*" height="[^"]*"/, '')
   .replace('<svg ', '<svg class="logo" role="img" aria-label="FOREVENTOS" ')
-  .split('fill="#1A2419"').join('fill="currentColor"')
+  .replace(/fill="#1[0-9A-F]{5}"/g, 'fill="currentColor"')
 // {{logo}} y {{i:nombre}} (icono SVG en línea). Los botones .btn llevan el texto duplicado
 // (data-t) para que ruede al pasar el ratón, y dos flechas que se relevan.
 const fill = (s) => s
