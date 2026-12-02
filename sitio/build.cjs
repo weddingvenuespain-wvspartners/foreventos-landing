@@ -145,6 +145,7 @@ for (const p of BUILD) {
     .replace('{{lang}}', L.lang)
     .replace('{{locale}}', L.locale)
     .replace('{{locale_alt}}', L.lang === 'es' ? LANGS.en.locale : LANGS.es.locale)
+    .replace(/{{og}}/g, L.lang === 'en' ? 'og-cover-en.jpg' : 'og-cover.jpg')
     .replace('{{saltar}}', L.saltar)
     .replace('{{alternates}}', alternates)
     .replace(/\{\{title\}\}/g, esc(p.title))
