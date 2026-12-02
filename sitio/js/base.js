@@ -3,7 +3,7 @@
   var EN = document.documentElement.lang === 'en';
   var TX = EN ? {
     abrir:'Open menu', cerrar:'Close menu', enviando:'Sending…',
-    contactOk:'Message received! We’ll reply within 24 working hours.',
+    contactOk:'Thank you. We’ll reply within 24 working hours.',
     contactErr:'We couldn’t send it. We’re opening your email so you can write to us directly.',
     demoOk:'Request received! We’ll review it and email you your personal demo link.',
     demoErr:'We couldn’t send it. Email us at info@foreventos.com and we’ll send it over.',
@@ -11,7 +11,7 @@
     e429:'You’ve sent several messages in a row. Wait a few minutes or email us at info@foreventos.com.'
   } : {
     abrir:'Abrir menú', cerrar:'Cerrar menú', enviando:'Enviando…',
-    contactOk:'¡Mensaje recibido! Te respondemos en menos de 24 horas laborables.',
+    contactOk:'Gracias. Te respondemos en menos de 24 horas laborables.',
     contactErr:'No se ha podido enviar. Te abrimos tu correo para que nos escribas directamente.',
     demoOk:'¡Solicitud recibida! La revisamos y te enviamos por email tu enlace personal a la demo.',
     demoErr:'No se ha podido enviar. Escríbenos a info@foreventos.com y te la enviamos.',
@@ -188,7 +188,7 @@
         if (btn) btn.disabled = true; if (label) label.textContent = TX.enviando;
         fetch(cfg.api, { method:'POST', headers:{ 'Content-Type':'application/json' }, body:JSON.stringify(cfg.body(v)) })
           .then(function(r){ if (!r.ok){ var er = new Error('HTTP ' + r.status); er.status = r.status; throw er; } return r.json(); })
-          .then(function(){ show('ok', cfg.ok); f.reset(); })
+          .then(function(){ show('ok', cfg.ok); f.reset(); f.classList.add('enviado'); if (f.getBoundingClientRect().top < 0) f.scrollIntoView({ block:'center' }); })
           .catch(function(er){
             if (er && er.status === 400){ show('err', TX.e400); return; }
             if (er && er.status === 429){ show('err', TX.e429); return; }
@@ -202,8 +202,8 @@
       });
     });
     // /contacto?interes=… preselecciona lo que le interesa
-    var sel = document.querySelector('#contactForm select[name=interest]'), q = new URLSearchParams(location.search).get('interes');
-    if (sel && q) [].forEach.call(sel.options, function(o){ if (o.getAttribute('data-k') === q) sel.value = o.value; });
+    var q = new URLSearchParams(location.search).get('interes');
+    if (q) [].forEach.call(document.querySelectorAll('#contactForm input[name=interest]'), function(o){ if (o.getAttribute('data-k') === q) o.checked = true; });
   })();
 
   /* Submenú fijo de servicios: marca la sección en la que estás */

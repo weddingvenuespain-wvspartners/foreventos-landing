@@ -61,7 +61,7 @@ const PAGES = [
     file: 'contacto.html', dir: 'contacto', path: '/contacto',
     title: 'Contacto · FOREVENTOS',
     desc: 'Cuéntanos tu negocio y te decimos por dónde empezar. Te respondemos en menos de 24 horas laborables.',
-    css: ['paginas.css'], js: [],
+    css: ['inicio.css', 'paginas.css', 'servicios.css', 'contacto.css'], js: ['servicios.js'],
     en: {
       dir: 'en/contact', path: '/en/contact',
       title: 'Contact · FOREVENTOS',

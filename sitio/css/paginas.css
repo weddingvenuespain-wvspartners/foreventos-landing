@@ -278,21 +278,8 @@ small.ph-l{ width:75%; height:7px; }
 .pj-dl dt{ font-size:12px; font-weight:600; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px; }
 .pj-dl dd{ margin:0; font-weight:500; }
 
-/* ================= Contacto ================= */
-.contacto{ padding:clamp(28px, 6vh, 64px) 0 clamp(48px, 8vh, 90px); }
-.ct-in{ display:grid; grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr); gap:clamp(36px, 6vw, 90px); align-items:start; }
-.ct-side h1{ font-size:clamp(36px, min(4.6vw, 8.4vh), 72px); }
-.ct-vias{ display:grid; gap:8px; margin-top:24px; max-width:420px; }
-.ct-vias a{ display:flex; align-items:center; gap:14px; padding:12px 16px 12px 12px; border-radius:18px; background:#fff; box-shadow:0 0 0 1px var(--line); transition:transform .5s var(--ease), box-shadow .5s; }
-.ct-vias a:hover{ transform:translateX(4px); box-shadow:0 0 0 1px var(--green); }
-.ct-vias small{ display:block; font-size:12px; color:var(--muted); }
-.ct-vias b{ font-size:15.5px; }
-.ct-pasos{ list-style:none; margin:24px 0 0; padding:0; display:grid; gap:14px; max-width:420px; }
-.ct-pasos li{ display:flex; gap:14px; align-items:flex-start; color:var(--muted); font-size:15px; }
-.ct-pasos span{ flex:none; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; font-size:12px; font-weight:700; color:#fff; background:var(--ink); }
-
 @media (max-width:1020px){
-  .srv-in, .demo-in, .ct-in, .pj{ grid-template-columns:1fr; }
+  .srv-in, .demo-in, .pj{ grid-template-columns:1fr; }
   .srv-in.inv .srv-txt, .pj.inv .pj-vis{ order:0; }
   .feats{ grid-template-columns:1fr 1fr; }
   .trabajo{ grid-template-columns:1fr 1fr; }

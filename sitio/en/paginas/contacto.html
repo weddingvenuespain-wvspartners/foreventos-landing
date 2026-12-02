@@ -1,47 +1,61 @@
-<section class="ph contacto">
-  <div class="wrap ct-in">
-    <div class="ct-side">
-      <span class="tag rv">Contact</span>
-      <h1 class="split">Let’s talk about your <em>business</em></h1>
-      <p class="lead rv" style="--d:3">Tell us what you do and what you want to achieve. We reply within 24 working hours with a clear proposal and no obligation.</p>
-      <div class="ct-vias rv" style="--d:4">
-        <a href="https://wa.me/34687657367" target="_blank" rel="noopener"><span class="fi">{{i:whatsapp}}</span><span><small>WhatsApp</small><b>+34 687 657 367</b></span></a>
-        <a href="mailto:info@foreventos.com"><span class="fi">{{i:email}}</span><span><small>Email</small><b>info@foreventos.com</b></span></a>
+<!-- Cabecera: el formulario entra en la primera pantalla. Los value van en español en los dos idiomas: son lo que recibe el equipo -->
+<section class="hero ct-hero">
+  <div class="hero-card">
+    <div class="hero-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="luz"></i><span class="grano"></span></div>
+    <div class="wrap ct-in">
+      <div class="ct-side">
+        <span class="tag">Contact</span>
+        <h1>Let’s talk about <em>your business</em></h1>
+        <p>Tell us what you’d like to improve. We reply within 24 working hours, with no obligation.</p>
+        <div class="ct-vias">
+          <a class="wa" href="https://wa.me/34687657367" target="_blank" rel="noopener">{{i:whatsapp}}<span><em>Message us on </em>WhatsApp<small>+34 687 657 367</small></span></a>
+          <a href="mailto:info@foreventos.com">{{i:email}}<span><em>Or by </em>email<small>info@foreventos.com</small></span></a>
+        </div>
       </div>
-      <ol class="ct-pasos rv" style="--d:5">
-        <li><span>1</span>You write to us and we call you to understand your business</li>
-        <li><span>2</span>We send you a plan: what to do, in what order and what it costs</li>
-        <li><span>3</span>If it’s a website, we show you a free draft before you decide</li>
-      </ol>
+      <form class="form ct-form" id="contactForm" method="post" novalidate>
+        <fieldset class="ct-op"><legend>What do you want to improve first?</legend><div><label><input type="radio" name="interest" value="Una web nueva" data-k="web"><span>My website</span></label><label><input type="radio" name="interest" value="Google o redes sociales" data-k="google"><span>Being found</span></label><label><input type="radio" name="interest" value="La gestión comercial (plataforma)" data-k="gestion"><span>Closing more sales</span></label><label><input type="radio" name="interest" value="Un sistema a medida" data-k="medida"><span>Saving time</span></label><label><input type="radio" name="interest" value="No lo tengo claro, aconsejadme" checked><span>Not sure yet</span></label></div></fieldset>
+        <fieldset class="ct-op"><legend>What kind of business do you have?</legend><div><label><input type="radio" name="business_type" value="Espacio u hotel" required><span>Venue or hotel</span></label><label><input type="radio" name="business_type" value="Wedding planner" required><span>Wedding planner</span></label><label><input type="radio" name="business_type" value="Catering" required><span>Catering</span></label><label><input type="radio" name="business_type" value="Otro negocio de eventos" required><span>Other</span></label></div></fieldset>
+        <div class="f-grid">
+          <label class="f-field"><span>Full name</span><input type="text" name="name" required autocomplete="name" placeholder="Emma Clarke"></label>
+          <label class="f-field"><span>Business name</span><input type="text" name="venue" required autocomplete="organization" placeholder="The Olive Grove Estate"></label>
+          <label class="f-field"><span>Email</span><input type="email" name="email" required autocomplete="email" placeholder="you@yourcompany.com"></label>
+          <label class="f-field"><span>Phone (optional)</span><input type="tel" name="phone" autocomplete="tel" placeholder="+44 7700 900000"></label>
+          <label class="f-field f-wide"><span>Tell us more (optional)</span><textarea name="message" placeholder="What you’d like to achieve, your website address…"></textarea></label>
+        </div>
+        <div class="f-trampa" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="ct-ok" aria-hidden="true">{{i:check}}<b>Message received</b></div>
+        <p class="f-status" role="status" aria-live="polite"></p>
+        <a class="ct-otra" href="/en/projects">In the meantime, see our projects {{i:flecha}}</a>
+        <div class="f-foot">
+          <p class="f-legal">Data controller: WVS Partners, S.L. Purpose: to reply to your request. You can exercise your rights at info@foreventos.com. More information in our <a href="https://app.foreventos.com/privacy" target="_blank" rel="noopener">Privacy policy</a>.</p>
+          <button type="submit" class="btn btn-dark"><span>Send</span><i>{{i:flecha}}</i></button>
+        </div>
+      </form>
     </div>
+  </div>
+</section>
 
-    <!-- Los value van en español: el mensaje llega al equipo igual que desde la versión en español -->
-    <form class="form rv" style="--d:2" id="contactForm" method="post" novalidate>
-      <div class="f-grid">
-        <label class="f-field"><span>Full name</span><input type="text" name="name" required autocomplete="name" placeholder="Emma Clarke"></label>
-        <label class="f-field"><span>Email</span><input type="email" name="email" required autocomplete="email" placeholder="you@yourcompany.com"></label>
-        <label class="f-field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" placeholder="+44 7700 900000"></label>
-        <label class="f-field"><span>Your business</span><input type="text" name="venue" required autocomplete="organization" placeholder="The Olive Grove Estate"></label>
-        <label class="f-field"><span>You are…</span>
-          <select name="business_type"><option value="Espacio u hotel">A venue or hotel</option><option value="Wedding planner">A wedding planner</option><option value="Catering">A caterer</option><option value="Otro negocio de eventos">Another events business</option></select>
-        </label>
-        <label class="f-field"><span>You’re interested in</span>
-          <select name="interest">
-            <option value="No lo tengo claro, aconsejadme">Not sure yet, advise me</option>
-            <option data-k="web" value="Una web nueva">A new website</option>
-            <option data-k="gestion" value="La gestión comercial (plataforma)">Sales management (platform)</option>
-            <option data-k="google" value="Google o redes sociales">Google or social media</option>
-            <option data-k="medida" value="Un sistema a medida">A custom system</option>
-          </select>
-        </label>
-        <label class="f-field f-wide"><span>Tell us more (optional)</span><textarea name="message" placeholder="What you’d like to improve or achieve…"></textarea></label>
-      </div>
-      <div class="f-trampa" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <p class="f-status" role="status" aria-live="polite"></p>
-      <div class="f-foot">
-        <p class="f-legal">Data controller: WVS Partners, S.L. Purpose: to reply to your request. You can exercise your rights at info@foreventos.com. More information in our <a href="https://app.foreventos.com/privacy" target="_blank" rel="noopener">Privacy policy</a>.</p>
-        <button type="submit" class="btn btn-dark"><span>Send</span><i>{{i:flecha}}</i></button>
-      </div>
-    </form>
+<!-- Qué pasa después: cada paso se ve -->
+<section class="ct-d">
+  <div class="wrap">
+    <div class="ct-dh"><span class="tag">What’s next</span><h2 class="h2">What happens <em>when you write to us</em></h2></div>
+    <div class="pq-g ct-g">
+      <article class="pq-c ct-a"><div><h3>We talk to you</h3><p>To understand your business and what is holding you back right now.</p></div><div><div class="pq-chat" aria-hidden="true"><span class="yo">Lots of couples write to us, but then they stop replying.</span><span class="fe"><i>{{i:arco}}</i><em>Tell us what you send them now, and how quickly.</em></span></div><small class="ct-n">Example conversation</small></div></article>
+      <article class="pq-c ct-b"><div><h3>We send you a plan</h3><p>Clear and in writing, so you can decide in your own time.</p></div><div class="ct-plan" aria-hidden="true"><b>A plan for your business</b><span style="--n:0"><i>{{i:check}}</i>What to do</span><span style="--n:1"><i>{{i:check}}</i>In what order</span><span style="--n:2"><i>{{i:check}}</i>Fixed price</span></div></article>
+      <article class="pq-c ct-w"><div><h3>If it’s a website, you see it first</h3><p>We design a free draft with your brand and your photos. You decide afterwards.</p><small class="ct-n">Mercedes Serrano’s real website</small></div><div class="ct-v" aria-hidden="true"><div class="nq-tel"><div class="bp-pant"><img src="/boceto/recorrido-movil.jpg" alt="" width="351" height="3780" loading="lazy" decoding="async"></div></div></div></article>
+    </div>
+    <blockquote class="cz-resena ct-r"><span class="cz-estrellas" role="img" aria-label="5 out of 5">{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}{{i:estrella}}</span><p>“I was nervous about changing my website after bad experiences with other providers. With you I felt I could trust you: <mark>you understood what I wanted to convey</mark>, you were patient with every change, and I got it right.”</p><footer class="cz-quien"><img src="/clientes/mercedes-logo.jpg" alt="" width="160" height="160" loading="lazy" decoding="async"><span>Mercedes Serrano<small>Wedding planner · Madrid and Toledo</small></span></footer></blockquote>
+  </div>
+</section>
+
+<section class="sec faq-sec ct-faq">
+  <div class="wrap">
+    <div class="sec-head center"><span class="tag rv">Frequently asked questions</span><h2 class="h2 split">Before you <em>write to us</em></h2></div>
+    <div class="faq rv">
+      <details><summary>Does writing to you commit me to anything?<i>{{i:mas}}</i></summary><p>No. We talk, we send you the plan with its price, and you decide.</p></details>
+      <details><summary>What exactly is free?<i>{{i:mas}}</i></summary><p>The draft of your website. If you like it, we give you a fixed price to build it, before we start.</p></details>
+      <details><summary>Do I have to take everything?<i>{{i:mas}}</i></summary><p>No. You can start with a single service and add the rest when you need it.</p></details>
+      <details><summary>Is there a minimum contract?<i>{{i:mas}}</i></summary><p>No. You can cancel monthly services whenever you like.</p></details>
+    </div>
   </div>
 </section>
